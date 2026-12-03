@@ -3,10 +3,8 @@
 Full-stack developer at **[Lebane](https://www.lebane.app/ar)** with ~7 years building products with **React** and **TypeScript**.
 I lead the team building Lebane's expansion into the Mexican market, and I'm moving toward **Product Engineering** with AI-augmented workflows.
 
-<a href="https://www.linkedin.com/in/diego-brunetto/">
-  <img align="left" alt="LinkedIn" width="22px" src="https://icongr.am/fontawesome/linkedin.svg?size=128&color=70c8ff" />
-</a>
-<br />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-brunetto/)
+[![X](https://img.shields.io/badge/@__d11o-000000?logo=x&logoColor=white)](https://x.com/_d11o)
 
 ## 🔭 What I'm working on
 
